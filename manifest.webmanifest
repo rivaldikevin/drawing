@@ -1,0 +1,19 @@
+{
+  "name": "Drawing",
+  "short_name": "Drawing",
+  "description": "Jiplak gambar dari layar HP ke kertas dengan kamera atau mode lightbox.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F1F4F0",
+  "theme_color": "#1F5A48",
+  "lang": "id",
+  "categories": ["art", "education", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
